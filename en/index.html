@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>First (nickname) Last Name (site.yml)</title>
+  <meta name="description" content="desc.">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = "auto";
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+      }
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']]
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+      }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body class="page-about">
+  <div class="site-shell">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../en/index.html">First (nickname) Last Name (site.yml)</a>
+
+    <nav class="site-nav" aria-label="Main">
+      <a class="nav-link is-active"
+         href="../en/index.html#about">About</a>
+      <a class="nav-link"
+         href="../en/blog/index.html">Blog</a>
+      <a class="nav-link"
+         href="../en/cv/index.html">CV</a>
+    </nav>
+
+    <div class="header-tools">
+<div class="search-widget" data-search>
+  <input class="search-input" type="search" autocomplete="off" spellcheck="false"
+         placeholder="Search posts..." aria-label="Search">
+  <div class="search-panel" hidden>
+    <div class="search-results"></div>
+  </div>
+</div>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle
+              aria-label="Toggle theme" title="Toggle theme">
+        <span class="icon-sun" aria-hidden="true">☀</span>
+        <span class="icon-moon" aria-hidden="true">☾</span>
+      </button>
+
+      <div class="lang-switch" aria-label="Language">
+          <a class="lang-link" lang="zh" href="../zh/index.html">中文</a>
+          <span class="lang-link is-active" lang="en">EN</span>
+      </div>
+    </div>
+  </div>
+</header>    <main class="site-main">
+      <div class="container">
+<section id="about" class="about">
+  <div class="about-head">
+    <div class="about-text">
+      <h1 class="site-name">First (nickname) Last Name (site.yml)</h1>
+      <p class="headline">headline</p>
+    </div>
+  </div>
+
+  <div class="prose intro"><p>Hi, I'm <strong>Your Name</strong>. This is my personal site.</p>
+<div class="math math-display">\[P \neq NP\]</div>
+<ul>
+<li>Somehting</li>
+<li>something else</li>
+</ul>
+<p>For the full story, see my <a href="../en/cv/index.html">CV</a>.</p></div>
+
+  <ul class="contact-list">
+    <li><a class="contact-link" href="mailto:you@example.com">Email</a></li>
+    <li><a class="contact-link" href="https://github.com/yourname" target="_blank" rel="noopener">GitHub</a></li>
+    <li><a class="contact-link" href="https://scholar.google.com/" target="_blank" rel="noopener">Google Scholar</a></li>
+  </ul>
+</section>
+
+<section class="home-section">
+  <div class="section-head">
+    <h2>Recent posts</h2>
+    <a class="more-link" href="../en/blog/index.html">All posts →</a>
+  </div>
+  <div class="post-list">
+<article class="post-card">
+  <a class="post-card-title" href="../en/blog/nes-css-dark-mode.html">NES.css and a Theme That Actually Toggles</a>
+  <div class="post-card-meta">
+    <time datetime="2026-03-02">Mar 2, 2026</time>
+<span class="tag">css</span><span class="tag">design</span><span class="tag">nes-css</span>  </div>
+<p class="post-card-excerpt">nes.css looks great, but it ships a single palette: black pixel borders on white. A dark theme needs real variables, not filter: invert . Define two sets of variables Then…</p></article><article class="post-card">
+  <a class="post-card-title" href="../en/blog/hello-static-site.html">Why I Made This Blog a Static Site</a>
+  <div class="post-card-meta">
+    <time datetime="2026-01-18">Jan 18, 2026</time>
+<span class="tag">static-site</span><span class="tag">python</span><span class="tag">tooling</span>  </div>
+<p class="post-card-excerpt">A blog shouldn&#39;t need a whole service to stay alive. Posts are text, pages are text, and what readers get is text. So why not compute it locally? One command builds the whole site…</p></article>  </div>
+</section>
+
+<section class="home-section">
+  <div class="section-head">
+    <h2>Publications</h2>
+  </div>
+<ol class="pub-list pub-list-compact">
+  <li class="pub">
+    <div class="pub-title">A Sample Paper About Static Site Generation</div>
+    <div class="pub-meta">
+      <span class="pub-authors">Your Name, A. Coauthor</span> ·
+      <span class="pub-venue">Example Conference 2025</span>
+<span class="pub-note">Spotlight</span>    </div>
+    <div class="pub-links">
+      <a class="mini-link" href="https://example.com/paper.pdf" target="_blank" rel="noopener">paper</a>
+      <a class="mini-link" href="https://github.com/yourname/example" target="_blank" rel="noopener">code</a>
+    </div>
+  </li>
+  <li class="pub">
+    <div class="pub-title">Another Sample Paper About Embeddings</div>
+    <div class="pub-meta">
+      <span class="pub-authors">Your Name, B. Coauthor, C. Coauthor</span> ·
+      <span class="pub-venue">Example Workshop 2024</span>
+    </div>
+    <div class="pub-links">
+      <a class="mini-link" href="https://example.com/paper2.pdf" target="_blank" rel="noopener">paper</a>
+    </div>
+  </li>
+</ol></section>
+      </div>
+    </main>
+<footer class="site-footer">
+  <div class="container">
+    <p>
+  © 2026 First (nickname) Last Name (site.yml) ·
+  <a href="mailto:you@example.com">Email</a> ·
+  <a href="https://github.com/yourname">GitHub</a> ·
+  用 Python 生成的静态站
+</p>
+  </div>
+</footer>  </div>
+<button class="back-to-top" type="button" data-backtop
+        aria-label="Back to top" title="Back to top">▲</button>  <script>window.SITE = {"lang": "en", "root": "../", "searchIndexUrl": "../data/search-en.json", "strings": {"empty": "Type to search posts", "noResults": "No matching posts", "recent": "Recent posts", "results": "Results"}};</script>
+  <script src="../data/search-en.js"></script>
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

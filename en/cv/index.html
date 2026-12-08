@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV · First (nickname) Last Name (site.yml)</title>
+  <meta name="description" content="headline (cv.yml)">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = "auto";
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+      }
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body class="page-cv">
+  <div class="site-shell">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../en/index.html">First (nickname) Last Name (site.yml)</a>
+
+    <nav class="site-nav" aria-label="Main">
+      <a class="nav-link"
+         href="../../en/index.html#about">About</a>
+      <a class="nav-link"
+         href="../../en/blog/index.html">Blog</a>
+      <a class="nav-link is-active"
+         href="../../en/cv/index.html">CV</a>
+    </nav>
+
+    <div class="header-tools">
+<div class="search-widget" data-search>
+  <input class="search-input" type="search" autocomplete="off" spellcheck="false"
+         placeholder="Search posts..." aria-label="Search">
+  <div class="search-panel" hidden>
+    <div class="search-results"></div>
+  </div>
+</div>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle
+              aria-label="Toggle theme" title="Toggle theme">
+        <span class="icon-sun" aria-hidden="true">☀</span>
+        <span class="icon-moon" aria-hidden="true">☾</span>
+      </button>
+
+      <div class="lang-switch" aria-label="Language">
+          <a class="lang-link" lang="zh" href="../../zh/cv/index.html">中文</a>
+          <span class="lang-link is-active" lang="en">EN</span>
+      </div>
+    </div>
+  </div>
+</header>    <main class="site-main">
+      <div class="container">
+<header class="cv-head">
+  <div>
+    <h1>First (nickname) Last Name (cv.yml)</h1>
+    <p class="headline">headline (cv.yml)</p>
+  </div>
+  <a class="pixel-btn cv-pdf-btn" href="../../en/cv/cv.pdf" download>Download PDF</a>
+</header>
+
+<div class="cv-sections">
+  <section class="cv-block">
+    <h2>Contact</h2>
+    <ul class="cv-contact">
+<li><span>Email</span><a href="mailto:you@example.com">you@example.com</a></li><li><span>Phone</span><span>+86 000 0000 0000</span></li><li><span>Location</span><span>Shanghai, China</span></li><li><span>Website</span><a href="https://example.com">https://example.com</a></li><li><span>GitHub</span><a href="https://github.com/yourname">github.com/yourname</a></li>    </ul>
+  </section>
+
+  <section class="cv-block">
+    <h2>Summary</h2>
+    <p class="cv-summary">Just Summary.</p>
+  </section>
+
+  <section class="cv-block">
+    <h2>Experience</h2>
+    <div class="cv-item">
+      <div class="cv-item-head">
+        <h3>Job Title 1</h3>
+        <span class="cv-dates">Jan 2023 – Present</span>
+      </div>
+      <p class="cv-org">Org 1 · Shanghai</p>
+      <ul class="cv-bullets">
+<li>Point1</li><li>Point2</li><li>Point3</li>      </ul>
+    </div>
+    <div class="cv-item">
+      <div class="cv-item-head">
+        <h3>Frontend Intern</h3>
+        <span class="cv-dates">Jun 2022 – Sep 2022</span>
+      </div>
+      <p class="cv-org">Example Studio · Remote</p>
+      <ul class="cv-bullets">
+<li>Point1</li><li>Point2</li>      </ul>
+    </div>
+  </section>
+
+  <section class="cv-block">
+    <h2>Education</h2>
+    <div class="cv-item">
+      <div class="cv-item-head">
+        <h3>B.Sc. in Computer Science</h3>
+        <span class="cv-dates">Sep 2019 – Jun 2023</span>
+      </div>
+      <p class="cv-org">Jialidun University · Hangzhou, China</p>
+<p class="cv-details">Thesis: semantic blog retrieval with sentence embeddings. GPA 6.7/4.0.</p>    </div>
+  </section>
+
+  <section class="cv-block">
+    <h2>Publications</h2>
+<ol class="pub-list pub-list-compact">
+  <li class="pub">
+    <div class="pub-title">A Sample Paper About Static Site Generation</div>
+    <div class="pub-meta">
+      <span class="pub-authors">Your Name, A. Coauthor</span> ·
+      <span class="pub-venue">Example Conference 2025</span>
+<span class="pub-note">Spotlight</span>    </div>
+    <div class="pub-links">
+      <a class="mini-link" href="https://example.com/paper.pdf" target="_blank" rel="noopener">paper</a>
+      <a class="mini-link" href="https://github.com/yourname/example" target="_blank" rel="noopener">code</a>
+    </div>
+  </li>
+  <li class="pub">
+    <div class="pub-title">Another Sample Paper About Embeddings</div>
+    <div class="pub-meta">
+      <span class="pub-authors">Your Name, B. Coauthor, C. Coauthor</span> ·
+      <span class="pub-venue">Example Workshop 2024</span>
+    </div>
+    <div class="pub-links">
+      <a class="mini-link" href="https://example.com/paper2.pdf" target="_blank" rel="noopener">paper</a>
+    </div>
+  </li>
+</ol>  </section>
+
+  <section class="cv-block">
+    <h2>Skills</h2>
+    <ul class="cv-skills">
+      <li>
+        <span class="skill-cat">Languages</span>
+        <span class="skill-items"><span class="tag">Python</span><span class="tag">TypeScript</span><span class="tag">C++</span><span class="tag">SQL</span></span>
+      </li>
+      <li>
+        <span class="skill-cat">Frontend</span>
+        <span class="skill-items"><span class="tag">HTML / CSS</span><span class="tag">vanilla JS</span><span class="tag">Canvas</span><span class="tag">Jinja</span></span>
+      </li>
+      <li>
+        <span class="skill-cat">Tools</span>
+        <span class="skill-items"><span class="tag">Git</span><span class="tag">Linux</span><span class="tag">Markdown</span><span class="tag">transformers</span></span>
+      </li>
+    </ul>
+  </section>
+</div>
+      </div>
+    </main>
+<footer class="site-footer">
+  <div class="container">
+    <p>
+  © 2026 First (nickname) Last Name (site.yml) ·
+  <a href="mailto:you@example.com">Email</a> ·
+  <a href="https://github.com/yourname">GitHub</a> ·
+  用 Python 生成的静态站
+</p>
+  </div>
+</footer>  </div>
+<button class="back-to-top" type="button" data-backtop
+        aria-label="Back to top" title="Back to top">▲</button>  <script>window.SITE = {"lang": "en", "root": "../../", "searchIndexUrl": "../../data/search-en.json", "strings": {"empty": "Type to search posts", "noResults": "No matching posts", "recent": "Recent posts", "results": "Results"}};</script>
+  <script src="../../data/search-en.js"></script>
+  <script src="../../assets/js/site.js"></script>
+</body>
+</html>

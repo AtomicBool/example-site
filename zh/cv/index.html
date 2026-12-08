@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>简历 · First (nickname) Last Name (site.yml)</title>
+  <meta name="description" content="副标题 (cv.yml)">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = "auto";
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+      }
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body class="page-cv">
+  <div class="site-shell">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../zh/index.html">First (nickname) Last Name (site.yml)</a>
+
+    <nav class="site-nav" aria-label="Main">
+      <a class="nav-link"
+         href="../../zh/index.html#about">关于</a>
+      <a class="nav-link"
+         href="../../zh/blog/index.html">博客</a>
+      <a class="nav-link is-active"
+         href="../../zh/cv/index.html">简历</a>
+    </nav>
+
+    <div class="header-tools">
+<div class="search-widget" data-search>
+  <input class="search-input" type="search" autocomplete="off" spellcheck="false"
+         placeholder="搜索文章..." aria-label="搜索">
+  <div class="search-panel" hidden>
+    <div class="search-results"></div>
+  </div>
+</div>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle
+              aria-label="切换主题" title="切换主题">
+        <span class="icon-sun" aria-hidden="true">☀</span>
+        <span class="icon-moon" aria-hidden="true">☾</span>
+      </button>
+
+      <div class="lang-switch" aria-label="语言">
+          <span class="lang-link is-active" lang="zh">中文</span>
+          <a class="lang-link" lang="en" href="../../en/cv/index.html">EN</a>
+      </div>
+    </div>
+  </div>
+</header>    <main class="site-main">
+      <div class="container">
+<header class="cv-head">
+  <div>
+    <h1>First (nickname) Last Name (cv.yml)</h1>
+    <p class="headline">副标题 (cv.yml)</p>
+  </div>
+  <a class="pixel-btn cv-pdf-btn" href="../../zh/cv/cv.pdf" download>下载 PDF</a>
+</header>
+
+<div class="cv-sections">
+  <section class="cv-block">
+    <h2>联系方式</h2>
+    <ul class="cv-contact">
+<li><span>Email</span><a href="mailto:you@example.com">you@example.com</a></li><li><span>Phone</span><span>+86 000 0000 0000</span></li><li><span>Location</span><span>上海，中国</span></li><li><span>Website</span><a href="https://example.com">https://example.com</a></li><li><span>GitHub</span><a href="https://github.com/yourname">github.com/yourname</a></li>    </ul>
+  </section>
+
+  <section class="cv-block">
+    <h2>个人简介</h2>
+    <p class="cv-summary">这是一段   总结。</p>
+  </section>
+
+  <section class="cv-block">
+    <h2>工作经历</h2>
+    <div class="cv-item">
+      <div class="cv-item-head">
+        <h3>工作职务 1</h3>
+        <span class="cv-dates">2023.01 – 至今</span>
+      </div>
+      <p class="cv-org">Org 1 · 上海</p>
+      <ul class="cv-bullets">
+<li>第一点</li><li>第二点</li><li>第三点</li>      </ul>
+    </div>
+    <div class="cv-item">
+      <div class="cv-item-head">
+        <h3>前端实习生</h3>
+        <span class="cv-dates">2022.06 – 2022.09</span>
+      </div>
+      <p class="cv-org">Example Studio · 远程</p>
+      <ul class="cv-bullets">
+<li>第一点。</li><li>第二点。</li>      </ul>
+    </div>
+  </section>
+
+  <section class="cv-block">
+    <h2>教育背景</h2>
+    <div class="cv-item">
+      <div class="cv-item-head">
+        <h3>计算机科学学士</h3>
+        <span class="cv-dates">2019.09 – 2023.06</span>
+      </div>
+      <p class="cv-org">Jialidun University · 杭州，中国</p>
+<p class="cv-details">毕业设计: 基于句向量的博客语义检索。GPA 6.7/4.0。</p>    </div>
+  </section>
+
+  <section class="cv-block">
+    <h2>论文</h2>
+<ol class="pub-list pub-list-compact">
+  <li class="pub">
+    <div class="pub-title">A Sample Paper About Static Site Generation</div>
+    <div class="pub-meta">
+      <span class="pub-authors">Your Name, A. Coauthor</span> ·
+      <span class="pub-venue">Example Conference 2025</span>
+<span class="pub-note">Spotlight</span>    </div>
+    <div class="pub-links">
+      <a class="mini-link" href="https://example.com/paper.pdf" target="_blank" rel="noopener">paper</a>
+      <a class="mini-link" href="https://github.com/yourname/example" target="_blank" rel="noopener">code</a>
+    </div>
+  </li>
+  <li class="pub">
+    <div class="pub-title">Another Sample Paper About Embeddings</div>
+    <div class="pub-meta">
+      <span class="pub-authors">Your Name, B. Coauthor, C. Coauthor</span> ·
+      <span class="pub-venue">Example Workshop 2024</span>
+    </div>
+    <div class="pub-links">
+      <a class="mini-link" href="https://example.com/paper2.pdf" target="_blank" rel="noopener">paper</a>
+    </div>
+  </li>
+</ol>  </section>
+
+  <section class="cv-block">
+    <h2>技能</h2>
+    <ul class="cv-skills">
+      <li>
+        <span class="skill-cat">编程语言</span>
+        <span class="skill-items"><span class="tag">Python</span><span class="tag">TypeScript</span><span class="tag">C++</span><span class="tag">SQL</span></span>
+      </li>
+      <li>
+        <span class="skill-cat">前端</span>
+        <span class="skill-items"><span class="tag">HTML / CSS</span><span class="tag">vanilla JS</span><span class="tag">Canvas</span><span class="tag">Jinja</span></span>
+      </li>
+      <li>
+        <span class="skill-cat">工具</span>
+        <span class="skill-items"><span class="tag">Git</span><span class="tag">Linux</span><span class="tag">Markdown</span><span class="tag">transformers</span></span>
+      </li>
+    </ul>
+  </section>
+</div>
+      </div>
+    </main>
+<footer class="site-footer">
+  <div class="container">
+    <p>
+  © 2026 First (nickname) Last Name (site.yml) ·
+  <a href="mailto:you@example.com">Email</a> ·
+  <a href="https://github.com/yourname">GitHub</a> ·
+  用 Python 生成的静态站
+</p>
+  </div>
+</footer>  </div>
+<button class="back-to-top" type="button" data-backtop
+        aria-label="返回顶部" title="返回顶部">▲</button>  <script>window.SITE = {"lang": "zh", "root": "../../", "searchIndexUrl": "../../data/search-zh.json", "strings": {"empty": "\u8f93\u5165\u5173\u952e\u8bcd\u641c\u7d22\u6587\u7ae0", "noResults": "\u6ca1\u6709\u627e\u5230\u5339\u914d\u7684\u6587\u7ae0", "recent": "\u6700\u8fd1\u6587\u7ae0", "results": "\u641c\u7d22\u7ed3\u679c"}};</script>
+  <script src="../../data/search-zh.js"></script>
+  <script src="../../assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NES.css and a Theme That Actually Toggles · First (nickname) Last Name (site.yml)</title>
+  <meta name="description" content="nes.css looks great, but it ships a single palette: black pixel borders on white. A dark theme needs real variables, not filter: invert . Define two sets of variables Then…">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = "auto";
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+      }
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body class="page-blog">
+  <div class="site-shell">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../en/index.html">First (nickname) Last Name (site.yml)</a>
+
+    <nav class="site-nav" aria-label="Main">
+      <a class="nav-link"
+         href="../../en/index.html#about">About</a>
+      <a class="nav-link is-active"
+         href="../../en/blog/index.html">Blog</a>
+      <a class="nav-link"
+         href="../../en/cv/index.html">CV</a>
+    </nav>
+
+    <div class="header-tools">
+<div class="search-widget" data-search>
+  <input class="search-input" type="search" autocomplete="off" spellcheck="false"
+         placeholder="Search posts..." aria-label="Search">
+  <div class="search-panel" hidden>
+    <div class="search-results"></div>
+  </div>
+</div>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle
+              aria-label="Toggle theme" title="Toggle theme">
+        <span class="icon-sun" aria-hidden="true">☀</span>
+        <span class="icon-moon" aria-hidden="true">☾</span>
+      </button>
+
+      <div class="lang-switch" aria-label="Language">
+          <a class="lang-link" lang="zh" href="../../zh/blog/nes-css-dark-mode.html">中文</a>
+          <span class="lang-link is-active" lang="en">EN</span>
+      </div>
+    </div>
+  </div>
+</header>    <main class="site-main">
+      <div class="container">
+<article class="post">
+  <nav class="post-back">
+    <a href="../../en/blog/index.html">← Back to blog</a>
+  </nav>
+
+  <header class="post-head">
+    <h1>NES.css and a Theme That Actually Toggles</h1>
+    <div class="post-meta">
+      <span class="post-author">First (nickname) Last Name</span>
+      <span class="meta-sep">·</span>
+      <time datetime="2026-03-02">Mar 2, 2026</time>
+      <span class="meta-sep">·</span>
+<span class="tag">css</span><span class="tag">design</span><span class="tag">nes-css</span>    </div>
+  </header>
+
+  <div class="prose post-body">
+    <p><a href="https://nostalgic-css.github.io/NES.css/">nes.css</a> looks great, but it ships a
+single palette: black pixel borders on white. A dark theme needs real variables,
+not <code>filter: invert</code>.</p>
+<h2 id="define-two-sets-of-variables">Define two sets of variables</h2>
+<pre><code class="language-css">:root {
+  --bg: #f7f5ef;
+  --panel: #ffffff;
+  --text: #212529;
+  --border: #212529;
+}
+
+:root[data-theme=&quot;dark&quot;] {
+  --bg: #121418;
+  --panel: #1a1d23;
+  --text: #e9e9e6;
+  --border: #cfd2d6;
+}
+</code></pre>
+<p>Then override the fixed colors of nes.css:</p>
+<pre><code class="language-css">.nes-container {
+  border-image: none;
+  border: 4px solid var(--border);
+  background: var(--panel);
+  color: var(--text);
+}
+</code></pre>
+<h2 id="avoid-the-flash">Avoid the flash</h2>
+<p>Resolve the theme in <code>&lt;head&gt;</code> before any stylesheet loads:</p>
+<pre><code class="language-html">&lt;script&gt;
+(function () {
+  var t = localStorage.getItem(&quot;theme&quot;);
+  if (t !== &quot;light&quot; &amp;&amp; t !== &quot;dark&quot;) {
+    t = matchMedia(&quot;(prefers-color-scheme: dark)&quot;).matches ? &quot;dark&quot; : &quot;light&quot;;
+  }
+  document.documentElement.dataset.theme = t;
+})();
+&lt;/script&gt;
+</code></pre>
+<p>The toggle then only flips <code>data-theme</code> and stores a value. Everything else is CSS.</p>
+  </div>
+</article>
+      </div>
+    </main>
+<footer class="site-footer">
+  <div class="container">
+    <p>
+  © 2026 First (nickname) Last Name (site.yml) ·
+  <a href="mailto:you@example.com">Email</a> ·
+  <a href="https://github.com/yourname">GitHub</a> ·
+  用 Python 生成的静态站
+</p>
+  </div>
+</footer>  </div>
+<button class="back-to-top" type="button" data-backtop
+        aria-label="Back to top" title="Back to top">▲</button>  <script>window.SITE = {"lang": "en", "root": "../../", "searchIndexUrl": "../../data/search-en.json", "strings": {"empty": "Type to search posts", "noResults": "No matching posts", "recent": "Recent posts", "results": "Results"}};</script>
+  <script src="../../data/search-en.js"></script>
+  <script src="../../assets/js/site.js"></script>
+</body>
+</html>
